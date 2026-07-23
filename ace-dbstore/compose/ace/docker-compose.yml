@@ -1,4 +1,3 @@
-version: '3'
 services:
   dbstore:
     image: 'uazlibraries/ace-dbstore-mysql:1.12'
