@@ -1,6 +1,7 @@
 services:
   audit:
-    image: 'ghcr.io/chronopolis-digital-preservation/ace-audit-manager:1.15.0'
+    image: 'ghcr.io/chronopolis-digital-preservation/ace-audit-manager:1.16.0'
+    #image: 'ghcr.io/chronopolis-digital-preservation/ace-audit-manager:1.15.0'
     restart: always
     tty: true
     links:
