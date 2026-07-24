@@ -1,4 +1,5 @@
-FROM tomcat:8.5.51-jdk8
+FROM tomcat:9.0-jdk8
+#FROM tomcat:8.5.51-jdk8
 
 ENV ACE_V=1.15.0
 ENV ACE_AUDIT_TAR=ace-am-1.15.0-RELEASE MYSQL_JCONNECT_V=5.1.48 MYSQL_JCONNECT=mysql-connector-java-5.1.48

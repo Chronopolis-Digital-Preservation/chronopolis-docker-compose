@@ -24,6 +24,8 @@ fi
 
 mkdir -p "$CATALINA_HOME/webapps/ace-am"
 cd "$CATALINA_HOME/webapps/ace-am"
-unzip /opt/$ACE_AUDIT_TAR/ace-am.war
+#unzip /opt/$ACE_AUDIT_TAR/ace-am.war
+
+jar xf /opt/$ACE_AUDIT_TAR/ace-am.war
 
 /opt/ace-am/bootstrap.sh &
