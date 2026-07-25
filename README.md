@@ -171,3 +171,14 @@ Once the collection is preserved, you have successfully created a chronopolis st
 
 > Written with [StackEdit](https://stackedit.io/).
 
+# System Requirements
+
+- Ubuntu 22
+- Docker
+- lib-artifactory (jfrog)
+- ghcr.io (github container registry)
+- ace-dist-1.15.0-RELEASE-bin.tar.gz (still can't build)
+- https://github.com/ualibraries/ace-audit-manager (maybe just for reference)
+- umiacs (maybe just for reference)
+
+
