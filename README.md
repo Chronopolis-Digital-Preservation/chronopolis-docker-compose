@@ -181,4 +181,11 @@ Once the collection is preserved, you have successfully created a chronopolis st
 - https://github.com/ualibraries/ace-audit-manager (maybe just for reference)
 - umiacs (maybe just for reference)
 
+Images
+- ghcr.io/chronopolis-digital-preservation/ace-audit-manager:1.16.0
+- uazlibraries/ace-integrity-management
+- uazlibraries/ace-dbstore-mysql
+- local/chron-replication:latest
+- local/chron-ingest:latest
+- postgres:12.2
 
