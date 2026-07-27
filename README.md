@@ -173,7 +173,7 @@ Once the collection is preserved, you have successfully created a chronopolis st
 
 # System Requirements
 
-- Ubuntu 22
+- Ubuntu 22 (suspect newer will work)
 - Docker
 - lib-artifactory (jfrog)
 - ghcr.io (github container registry)
