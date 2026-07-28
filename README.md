@@ -175,7 +175,7 @@ Once the collection is preserved, you have successfully created a chronopolis st
 
 - Ubuntu 22/26 (and probably others)
 - Docker
-- lib-artifactory (jfrog)
+- lib-artifacts (artifactory from jfrog)
 - ACE container in ghcr.io (github container registry)
 - WAR ace-dist-1.15.0-RELEASE-bin.tar.gz (from audit-control-environment to build ACE container)
 - https://github.com/ualibraries/ace-audit-manager (maybe just for reference)
