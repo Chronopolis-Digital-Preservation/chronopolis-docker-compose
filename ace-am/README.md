@@ -10,7 +10,7 @@ https://github.com/ualibraries/ace-audit-manager
 cp <path>/audit-control-environment/ace-dist/target/ace-dist-1.15.0-RELEASE-bin.tar.gz .
 docker build --network host --rm -t local/ace-dev .
 ```
-Edit docker-compose to use and test
+Edit docker-compose to test
 ```
 services:
   audit:
