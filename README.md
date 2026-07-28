@@ -177,7 +177,7 @@ Once the collection is preserved, you have successfully created a chronopolis st
 - Docker
 - lib-artifactory (jfrog)
 - ACE container in ghcr.io (github container registry)
-- ace-dist-1.15.0-RELEASE-bin.tar.gz (from audit-control-environment to build ACE container)
+- WAR ace-dist-1.15.0-RELEASE-bin.tar.gz (from audit-control-environment to build ACE container)
 - https://github.com/ualibraries/ace-audit-manager (maybe just for reference)
 - umiacs (maybe just for reference)
 
@@ -190,7 +190,7 @@ Images
 - postgres:12.2
 
 Build Order
-- build ace-dist-1.15.0-RELEASE-bin.tar.gz in audit-control-environment
-- copy into ace-am and build/push ghcr.io/chronopolis-digital-preservation/ace-audit-manager:1.16.0
+- build WAR ace-dist-1.15.0-RELEASE-bin.tar.gz in audit-control-environment
+- copy WAR into ace-am and build/push ACE container to ghcr.io/chronopolis-digital-preservation/ace-audit-manager:1.16.0
 - build/run chronopolis menagerie
 
