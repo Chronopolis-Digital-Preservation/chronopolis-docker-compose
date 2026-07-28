@@ -177,7 +177,7 @@ Once the collection is preserved, you have successfully created a chronopolis st
 - Docker
 - lib-artifactory (jfrog)
 - ghcr.io (github container registry)
-- ace-dist-1.15.0-RELEASE-bin.tar.gz (still can't build)
+- ace-dist-1.15.0-RELEASE-bin.tar.gz (from audit-control-environment repo)
 - https://github.com/ualibraries/ace-audit-manager (maybe just for reference)
 - umiacs (maybe just for reference)
 
